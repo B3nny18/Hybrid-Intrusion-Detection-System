@@ -14,19 +14,7 @@ This project implements a hybrid IDS that uses K-Means clustering to identify an
 
 ## Dataset
 
-Uses the [NSL-KDD dataset](https://www.kaggle.com/datasets/hassan06/nslkdd). Download `KDDTrain+.txt` and `KDDTest+.txt` from that link and place them in the project root before running the notebook.
-
-## Usage
-
-1. Clone the repo and install dependencies:
-
-```bash
-git clone https://github.com/B3nny18/hybrid-ids-nsl-kdd.git
-cd hybrid-ids-nsl-kdd
-pip install torch scikit-learn pandas numpy matplotlib seaborn
-```
-
-2. Open and run `Clustering&Classification.ipynb` in Jupyter top to bottom.
+Uses the [NSL-KDD dataset](https://www.kaggle.com/datasets/hassan06/nslkdd). 
 
 ## Results
 
