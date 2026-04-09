@@ -18,12 +18,6 @@ Uses the [NSL-KDD dataset](https://www.kaggle.com/datasets/hassan06/nslkdd).
 
 ## Results
 
-| Metric    | Score |
-|-----------|-------|
-| Precision |       |
-| Recall    |       |
-| F1-Score  |       |
-
 **Visualizations generated:**
 
 ![Elbow Curve](elbow_curve.png)
@@ -31,10 +25,3 @@ Uses the [NSL-KDD dataset](https://www.kaggle.com/datasets/hassan06/nslkdd).
 ![Training Curves](training_curves.png)
 ![Confusion Matrix](confusion_matrix.png)
 
-## Background
-
-Built for **CSE 4089 – Applications of AI for Cybersecurity** at New Mexico Institute of Mining and Technology.
-
-## License
-
-MIT
